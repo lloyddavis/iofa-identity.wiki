@@ -1,4 +1,4 @@
-The Internet of Agreements Identity Insurance Consortium Workshop took place in London on 10th April 2018
+The Internet of Agreements Identity Insurance Consortium Workshop took place in London on 11th April 2018
 
 [[Session 1]]
 
